@@ -1,0 +1,103 @@
+.categories_page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px 16px;
+}
+
+.categories_page .categories_box {
+  width: 100%;
+  max-width: 360px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.categories_page .categories_box h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.categories_page .categories_field {
+  margin-bottom: 12px;
+}
+
+.categories_page .categories_field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.categories_page .categories_field input {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.categories_page .categories_btn {
+  width: 100%;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #e63946;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.categories_page .categories_btn:hover {
+  background: #c92c38;
+}
+
+.categories_page .categories_list {
+  width: 100%;
+  max-width: 360px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin: 0;
+  display: block;
+}
+
+.categories_page .categories_list h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.categories_page .categories_list > div {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.categories_page .categories_list > div:last-child {
+  border-bottom: none;
+}
+
+.categories_page .categories_list h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.categories_page .categories_list p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.categories_page .categories_list * {
+  position: static;
+  margin-left: 0;
+  float: none;
+}
+
+.categories_page .categories_list img {
+  display: none;
+}

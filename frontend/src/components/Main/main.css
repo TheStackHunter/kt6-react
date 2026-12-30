@@ -1,0 +1,505 @@
+.hero {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.hero_content {
+  width: 620px;
+  height: 640px;
+  background-color: #e7fafe;
+  border-radius: 50px 0 0 50px;
+}
+
+.hero_badge {
+  width: 156px;
+  height: 45px;
+  background-color: #ffffff;
+  margin-top: 50px;
+  margin-left: 50px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+}
+
+.hero_badge > p {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero_title {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: -4%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 50px;
+  margin-top: 32px;
+}
+
+.hero_desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 50px;
+  margin-top: 24px;
+}
+
+.hero_meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+  margin-left: 50px;
+}
+
+.hero_meta-item {
+  width: 139px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #4f4f4f;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -2%;
+}
+
+.hero_meta-item2 {
+  width: 119px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 30px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #4f4f4f;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -2%;
+}
+
+.hero_footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 104px;
+}
+
+.hero_author {
+  margin-left: 50px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero_author > img {
+  width: 50px;
+  height: 50px;
+}
+
+.hero_author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero_author-info > p:nth-child(1) {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  letter-spacing: -2%;
+  margin: 0;
+  color: #000000;
+  font-weight: 700;
+}
+
+.hero_author-info > p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  letter-spacing: -2%;
+  color: #4f4f4f;
+  font-weight: 500;
+  margin: 0;
+}
+
+.hero_btn {
+  width: 200px;
+  height: 60px;
+  background-color: #000000;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: -2;
+  border: none;
+  margin-right: 50px;
+  gap: 15px;
+}
+
+/* Блок Categories на главной */
+.categories_header {
+  margin-left: 80px;
+  display: flex;
+  justify-content: space-between;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: -4%;
+  align-items: center;
+  margin-right: 80px;
+  margin-top: 160px;
+}
+
+.categories_btn {
+  width: 200px;
+  height: 60px;
+  background-color: #e7fafe;
+  border-radius: 16px;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -2%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.categories_list {
+  display: flex;
+  margin-left: 100px;
+  margin-top: 80px;
+}
+
+.categories_item,
+.categories_item2,
+.categories_item3,
+.categories_item4,
+.categories_item5,
+.categories_item6 {
+  width: 180px;
+  height: 202px;
+  border-radius: 30px;
+  margin-left: 80px;
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -2%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.categories_item {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(243, 248, 233, 0.9) 100%);
+}
+
+.categories_item2 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(236, 247, 224, 0.9) 100%);
+}
+
+.categories_item3 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(253, 241, 241, 0.9) 100%);
+}
+
+.categories_item4 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 245, 223, 0.9) 100%);
+}
+
+.categories_item5 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(247, 247, 247, 0.9) 100%);
+}
+
+.categories_item6 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(249, 244, 244, 0.9) 100%);
+}
+
+.categories_item-img {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.categories_item-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.categories_item-title {
+  text-align: center;
+  padding: 0 8px;
+}
+
+/* Рецепты и промо (старый блок) */
+.recipes_header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 183px;
+}
+
+.recipes_header > p:nth-child(1) {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  letter-spacing: -4%;
+  margin: 0;
+}
+
+.recipes_header > p:nth-child(2) {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  text-align: center;
+  color: #4f4f4f;
+}
+
+.recipes_grid {
+  display: flex;
+  gap: 40px;
+  margin-left: 250px;
+  flex-wrap: wrap;
+}
+
+.recipe_card,
+.recipe_card2,
+.recipe_card3,
+.recipe_card4,
+.recipe_card5,
+.recipe_card6,
+.recipe_card7,
+.recipe_card8 {
+  width: 400px;
+  height: 434px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(231, 250, 254, 0.9) 100%);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 30px;
+}
+
+.recipe_card-like,
+.recipe_card-like2,
+.recipe_card-like3,
+.recipe_card-like4,
+.recipe_card-like5,
+.recipe_card-like6,
+.recipe_card-like7,
+.recipe_card-like8 {
+  width: 48px;
+  height: 48px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  margin-right: 20px;
+}
+
+.recipe_card-image,
+.recipe_card-image2,
+.recipe_card-image3,
+.recipe_card-image4,
+.recipe_card-image5,
+.recipe_card-image6,
+.recipe_card-image7,
+.recipe_card-image8 {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.recipe_card-title > p,
+.recipe_card-title2 > p,
+.recipe_card-title3 > p,
+.recipe_card-title4 > p,
+.recipe_card-title5 > p,
+.recipe_card-title6 > p,
+.recipe_card-title7 > p,
+.recipe_card-title8 > p {
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -4%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 16px;
+}
+
+.recipe_card-meta,
+.recipe_card-meta2,
+.recipe_card-meta3,
+.recipe_card-meta4,
+.recipe_card-meta5,
+.recipe_card-meta6,
+.recipe_card-meta7,
+.recipe_card-meta8 {
+  display: flex;
+  gap: 24px;
+  margin-left: 16px;
+}
+
+.recipe_card_meta-item > img,
+.recipe_card_meta-item2 > img,
+.recipe_card_meta-item3 > img,
+.recipe_card_meta-item4 > img,
+.recipe_card_meta-item5 > img,
+.recipe_card_meta-item6 > img,
+.recipe_card_meta-item7 > img,
+.recipe_card_meta-item8 > img {
+  width: 24px;
+  height: 24px;
+}
+
+.recipe_card_meta-item,
+.recipe_card_meta-item2,
+.recipe_card_meta-item3,
+.recipe_card_meta-item4,
+.recipe_card_meta-item5,
+.recipe_card_meta-item6,
+.recipe_card_meta-item7,
+.recipe_card_meta-item8 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4f4f4f;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -2%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chef_promo {
+  display: flex;
+  align-items: flex-end;
+  gap: 250px;
+  margin-left: 80px;
+}
+
+.chef_promo-text {
+  margin-left: 80px;
+  margin-top: 312px;
+}
+
+.chef_promo-title {
+  font-weight: 600;
+  font-size: 48px;
+  letter-spacing: -4%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chef_promo-desc {
+  color: #4f4f4f;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chef_promo-btn {
+  width: 180px;
+  height: 60px;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 16px;
+  border: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: -2%;
+  margin-top: 72px;
+}
+
+.chef_promo-image {
+  width: 651px;
+  height: 500px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(231, 250, 254, 0.9) 100%);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-left: 103px;
+  border-radius: 30px;
+  position: relative;
+}
+
+.chef_promo-image > img:nth-child(2) {
+  position: absolute;
+  top: 1px;
+  left: 90px;
+  width: 80px;
+  height: 80px;
+}
+
+.chef_promo-image > img:nth-child(3) {
+  position: absolute;
+  top: 1px;
+  right: 140px;
+  width: 50px;
+  height: 50px;
+}
+
+.chef_promo-image > img:nth-child(4) {
+  position: absolute;
+  top: 70px;
+  right: 10px;
+  width: 80px;
+  height: 80px;
+}
+
+.chef_promo-image > img:nth-child(5) {
+  position: absolute;
+  bottom: 80px;
+  left: -20px;
+  width: 50px;
+  height: 50px;
+}
+
+.instagram {
+  margin-top: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.instagram_header > p:nth-child(1) {
+  font-weight: 600;
+  font-size: 48px;
+  letter-spacing: -4%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.instagram_header > p:nth-child(2) {
+  color: #4f4f4f;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+

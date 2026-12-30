@@ -1,0 +1,30 @@
+.product_page {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+  }
+  
+  .product_page h2 {
+    margin: 0 0 14px;
+  }
+  
+  .product_page img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+  
+  .product_page h1 {
+    margin: 0 0 10px;
+    font-size: 26px;
+  }
+  
+  .product_page p {
+    margin: 6px 0;
+    font-size: 15px;
+  }
